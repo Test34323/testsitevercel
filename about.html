@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us – Your Organisation</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+<!-- TOP BAR -->
+<div class="top-bar"><div class="container"><div class="top-bar-left">
+  <span><i class="fa fa-phone"></i> <a href="tel:+919999999999">+91 99999 99999</a></span>
+  <span><i class="fa fa-envelope"></i> <a href="mailto:info@yourorganisation.org">info@yourorganisation.org</a></span>
+</div><div class="top-bar-right">
+  <div class="social-icons">
+    <a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a>
+  </div>
+  <div class="lang-toggle" id="langToggle"><span class="globe-icon">🌐</span>
+    <span id="langBadge" class="lang-badge">EN</span>
+    <span data-en="Kannada" data-kn="English">Kannada</span></div>
+</div></div></div>
+<!-- HEADER -->
+<header><div class="container"><div class="header-inner">
+  <div class="logo-wrap">
+    <div class="logo-placeholder"><img src="Logo/logo.png" alt="Logo" onerror="this.parentElement.innerHTML='<span>SW</span>'"/></div>
+    <div class="org-info"><div class="org-name" data-en="Your Organisation Name" data-kn="ನಿಮ್ಮ ಸಂಸ್ಥೆಯ ಹೆಸರು">Your Organisation Name</div>
+    <div class="org-details"><span><i class="fa fa-map-marker-alt"></i> Karnataka</span></div></div>
+  </div>
+  <div class="header-actions">
+    <form class="search-wrap" id="searchForm"><input type="search" id="searchInput" placeholder="Search…"/>
+    <button type="submit"><i class="fa fa-search"></i></button></form>
+    <a href="login.html" class="btn btn-login"><i class="fa fa-user"></i> Login</a>
+  </div>
+</div></div></header>
+<!-- NAV -->
+<nav><div class="container"><div class="nav-inner">
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html"><i class="fa fa-home"></i> <span data-en="Home" data-kn="ಮುಖಪುಟ">Home</span></a></li>
+    <li><a href="showcase.html"><span data-en="Showcase" data-kn="ಪ್ರದರ್ಶನ">Showcase</span></a></li>
+    <li><a href="news.html"><span data-en="News" data-kn="ಸುದ್ದಿ">News</span></a></li>
+    <li><a href="gallery.html"><span data-en="Gallery" data-kn="ಗ್ಯಾಲರಿ">Gallery</span></a></li>
+    <li><a href="programs.html"><span data-en="Programs" data-kn="ಕಾರ್ಯಕ್ರಮಗಳು">Programs</span><span class="arrow">▾</span></a>
+      <ul class="dropdown-menu">
+        <li><a href="programs.html#education">Education Support</a></li>
+        <li><a href="programs.html#health">Health &amp; Wellness</a></li>
+        <li><a href="programs.html#women">Women Empowerment</a></li>
+        <li><a href="programs.html#rural">Rural Development</a></li>
+      </ul></li>
+    <li><a href="members.html"><span data-en="Members" data-kn="ಸದಸ್ಯರು">Members</span></a></li>
+    <li><a href="about.html" class="active"><span data-en="About" data-kn="ನಮ್ಮ ಬಗ್ಗೆ">About</span><span class="arrow">▾</span></a>
+      <ul class="dropdown-menu">
+        <li><a href="about.html#mission">Our Mission</a></li>
+        <li><a href="members.html">Our Team</a></li>
+        <li><a href="about.html#reports">Annual Reports</a></li>
+        <li><a href="about.html#partners">Partners &amp; Donors</a></li>
+      </ul></li>
+    <li><a href="contact.html"><span data-en="Contact" data-kn="ಸಂಪರ್ಕ">Contact</span></a></li>
+  </ul>
+  <a href="index.html#donate" class="btn btn-donate" style="margin:6px 0 6px 10px;padding:9px 20px;font-size:0.85rem;"><i class="fa fa-heart"></i> Donate Now</a>
+  <button class="hamburger" id="hamburger"><i class="fa fa-bars"></i></button>
+</div></div></nav>
+<!-- PAGE BANNER -->
+<section class="page-banner">
+  <h1 data-en="About Us" data-kn="ನಮ್ಮ ಬಗ್ಗೆ">About Us</h1>
+  <p data-en="Our story, mission and values" data-kn="ನಮ್ಮ ಕಥೆ, ಮಿಷನ್ ಮತ್ತು ಮೌಲ್ಯಗಳು">Our story, mission and values</p>
+  <div class="breadcrumb"><a href="index.html">Home</a> › <span>About</span></div>
+  <div style="position:absolute;bottom:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--primary),var(--accent),var(--secondary))"></div>
+</section>
+<!-- ABOUT CONTENT -->
+<section style="padding:70px 0;background:var(--white);">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;">
+      <div>
+        <img src="Image/Background.jpg" alt="About Us" style="border-radius:var(--radius-lg);box-shadow:var(--shadow);" loading="lazy"/>
+      </div>
+      <div>
+        <h2 class="section-title" style="text-align:left;" data-en="Who We Are" data-kn="ನಾವು ಯಾರು">Who We Are</h2>
+        <div style="width:60px;height:4px;background:linear-gradient(90deg,var(--primary),var(--accent));border-radius:2px;margin:10px 0 20px;"></div>
+        <p style="color:var(--text-light);margin-bottom:16px;line-height:1.8;"
+           data-en="[Your Organisation Name] is a registered non-profit social welfare organisation based in Karnataka, India. Founded in [Year], we have been committed to uplifting marginalised communities through impactful programs in education, health, and livelihood."
+           data-kn="[ನಿಮ್ಮ ಸಂಸ್ಥೆ] ಕರ್ನಾಟಕ, ಭಾರತದಲ್ಲಿ ನೋಂದಾಯಿತ ಲಾಭರಹಿತ ಸಮಾಜ ಕಲ್ಯಾಣ ಸಂಸ್ಥೆಯಾಗಿದೆ. [ವರ್ಷ]ದಲ್ಲಿ ಸ್ಥಾಪಿಸಲಾಗಿದ್ದು, ನಾವು ಶಿಕ್ಷಣ, ಆರೋಗ್ಯ ಮತ್ತು ಜೀವನೋಪಾಯ ಕ್ಷೇತ್ರದಲ್ಲಿ ಪ್ರಭಾವಶಾಲಿ ಕಾರ್ಯಕ್ರಮಗಳ ಮೂಲಕ ಅಂಚಿನ ಸಮುದಾಯಗಳನ್ನು ಉದ್ಧರಿಸಲು ಬದ್ಧರಾಗಿದ್ದೇವೆ.">[Your Organisation Name] is a registered non-profit social welfare organisation based in Karnataka, India. Founded in [Year], we have been committed to uplifting marginalised communities through impactful programs in education, health, and livelihood.</p>
+        <p style="color:var(--text-light);margin-bottom:24px;line-height:1.8;"
+           data-en="We operate with complete transparency and accountability, ensuring every rupee donated directly benefits the communities we serve. Our team of dedicated volunteers and professionals work tirelessly to bring positive change."
+           data-kn="ನಾವು ಸಂಪೂರ್ಣ ಪಾರದರ್ಶಕತೆ ಮತ್ತು ಹೊಣೆಗಾರಿಕೆಯೊಂದಿಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತೇವೆ.">We operate with complete transparency and accountability, ensuring every rupee donated directly benefits the communities we serve.</p>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;">
+          <a href="contact.html" class="btn btn-primary">Contact Us</a>
+          <a href="index.html#donate" class="btn btn-donate">Donate Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- DYNAMIC ABOUT SECTIONS -->
+<div id="aboutDynamic" style="display:none;">
+  <!-- loaded from /api/about -->
+</div>
+<!-- STATIC FALLBACK (shown if API fails) -->
+<div id="aboutStatic">
+<section id="mission" style="padding:70px 0;background:var(--off-white);">
+  <div class="container">
+    <h2 class="section-title" data-en="Mission &amp; Vision" data-kn="ಧ್ಯೇಯ ಮತ್ತು ದೃಷ್ಟಿ">Mission &amp; Vision</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px;margin-top:40px;">
+      <div class="feature-card">
+        <div class="feature-icon red"><i class="fa fa-bullseye"></i></div>
+        <h3 class="feature-title" data-en="Our Mission" data-kn="ನಮ್ಮ ಧ್ಯೇಯ">Our Mission</h3>
+        <p class="feature-desc" data-en="To empower underprivileged communities through sustainable welfare programmes." data-kn="ಅಂಚಿನ ಸಮುದಾಯಗಳನ್ನು ಸಬಲಗೊಳಿಸುವುದು.">To empower underprivileged communities through sustainable welfare programmes.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon green"><i class="fa fa-eye"></i></div>
+        <h3 class="feature-title" data-en="Our Vision" data-kn="ನಮ್ಮ ದೃಷ್ಟಿ">Our Vision</h3>
+        <p class="feature-desc" data-en="A society where every individual has equal opportunity to live with dignity." data-kn="ಪ್ರತಿ ವ್ಯಕ್ತಿಗೂ ಘನತೆಯೊಂದಿಗೆ ಬಾಳಲು ಸಮಾನ ಅವಕಾಶ ಇರುವ ಸಮಾಜ.">A society where every individual has equal opportunity to live with dignity.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon gold"><i class="fa fa-star"></i></div>
+        <h3 class="feature-title" data-en="Our Values" data-kn="ನಮ್ಮ ಮೌಲ್ಯಗಳು">Our Values</h3>
+        <p class="feature-desc" data-en="Integrity, Compassion, Transparency, Inclusivity, and Community-first approach." data-kn="ಸಮಗ್ರತೆ, ಸಹಾನುಭೂತಿ, ಪಾರದರ್ಶಕತೆ ಮತ್ತು ಸಮುದಾಯ-ಮೊದಲ ವಿಧಾನ.">Integrity, Compassion, Transparency, Inclusivity, and Community-first approach.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- FOOTER (shared) -->
+<footer>
+  <div class="footer-top"><div class="container"><div class="footer-grid">
+    <div class="footer-brand"><div class="org-name">Your Organisation Name</div><p>Empowering communities across Karnataka.</p>
+      <div class="footer-social"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div>
+    </div>
+    <div><h4 class="footer-heading">Quick Links</h4><ul class="footer-links">
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li>
+      <li><a href="gallery.html">Gallery</a></li><li><a href="news.html">News</a></li>
+      <li><a href="members.html">Members</a></li><li><a href="contact.html">Contact</a></li>
+    </ul></div>
+    <div><h4 class="footer-heading">Programs</h4><ul class="footer-links">
+      <li><a href="programs.html#education">Education</a></li><li><a href="programs.html#health">Health</a></li>
+      <li><a href="programs.html#women">Women Empowerment</a></li><li><a href="programs.html#rural">Rural Development</a></li>
+    </ul></div>
+    <div><h4 class="footer-heading">Contact</h4><ul class="footer-contact">
+      <li><span class="icon"><i class="fa fa-map-marker-alt"></i></span> Karnataka – 560001</li>
+      <li><span class="icon"><i class="fa fa-phone"></i></span> <a href="tel:+919999999999">+91 99999 99999</a></li>
+      <li><span class="icon"><i class="fa fa-envelope"></i></span> <a href="mailto:info@yourorganisation.org">info@yourorganisation.org</a></li>
+    </ul></div>
+  </div></div></div>
+  <div class="footer-bottom"><div class="container">
+    <p>© 2026 Your Organisation Name. All rights reserved.</p>
+    <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
+  </div></div>
+</footer>
+<button class="back-to-top" id="backToTop"><i class="fa fa-chevron-up"></i></button>
+<script src="script.js"></script>
+</body></html>

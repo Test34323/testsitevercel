@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Organisation – Social Welfare</title>
+  <meta name="description" content="Empowering communities through education, health, and rural development in Karnataka." />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Favicon placeholder -->
+  <link rel="icon" href="Logo/favicon.ico" type="image/x-icon" />
+</head>
+<body>
+
+<!-- ====================================================
+     TOP BAR
+===================================================== -->
+<div class="top-bar">
+  <div class="container">
+    <div class="top-bar-left">
+      <span><i class="fa fa-phone"></i> &nbsp;<a href="tel:+919999999999">+91 99999 99999</a></span>
+      <span><i class="fa fa-envelope"></i> &nbsp;<a href="mailto:info@yourorganisation.org">info@yourorganisation.org</a></span>
+      <span><i class="fa fa-clock"></i> &nbsp;Mon–Sat: 9 AM – 6 PM</span>
+    </div>
+    <div class="top-bar-right">
+      <!-- Social Icons -->
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Twitter"  target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="YouTube"  target="_blank"><i class="fab fa-youtube"></i></a>
+      </div>
+      <!-- Language Toggle -->
+      <div class="lang-toggle" id="langToggle" title="Switch Language" role="button" tabindex="0">
+        <span class="globe-icon">🌐</span>
+        <span id="langBadge" class="lang-badge">EN</span>
+        <span data-en="Kannada" data-kn="English">Kannada</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ====================================================
+     HEADER
+===================================================== -->
+<header>
+  <div class="container">
+    <div class="header-inner">
+      <!-- Logo -->
+      <div class="logo-wrap">
+        <!-- Replace Logo/logo.png with your actual logo file -->
+        <div class="logo-placeholder" id="logoContainer">
+          <img src="Logo/logo.png" alt="Organisation Logo"
+               onerror="this.parentElement.innerHTML='<span>SW</span>'" />
+        </div>
+        <div class="org-info">
+          <div class="org-name">
+            <span data-en="Your Organisation Name" data-kn="ನಿಮ್ಮ ಸಂಸ್ಥೆಯ ಹೆಸರು">Your Organisation Name</span>
+          </div>
+          <div class="org-details">
+            <span><i class="fa fa-map-marker-alt"></i>
+              <span data-en="123, Main Road, Karnataka – 560001"
+                    data-kn="೧೨೩, ಮುಖ್ಯ ರಸ್ತೆ, ಕರ್ನಾಟಕ – ೫೬೦೦೦೧">123, Main Road, Karnataka – 560001</span>
+            </span>
+            <span><i class="fa fa-phone"></i> <span data-config="phone">+91 99999 99999</span></span>
+            <span><i class="fa fa-envelope"></i> <span data-config="email">info@yourorganisation.org</span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Search + Login -->
+      <div class="header-actions">
+        <form class="search-wrap" id="searchForm" role="search">
+          <input type="search" id="searchInput"
+                 placeholder="Search…" aria-label="Search website" />
+          <button type="submit" aria-label="Submit search"><i class="fa fa-search"></i></button>
+        </form>
+        <a href="login.html" class="btn btn-login">
+          <i class="fa fa-user"></i>
+          <span data-en=" Login" data-kn=" ಲಾಗಿನ್"> Login</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ====================================================
+     NAVIGATION
+===================================================== -->
+<nav role="navigation" aria-label="Main navigation">
+  <div class="container">
+    <div class="nav-inner">
+      <ul class="nav-menu" id="navMenu">
+        <li>
+          <a href="index.html" class="active">
+            <i class="fa fa-home"></i>&nbsp;
+            <span data-en="Home" data-kn="ಮುಖಪುಟ">Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="showcase.html">
+            <span data-en="Showcase" data-kn="ಪ್ರದರ್ಶನ">Showcase</span>
+          </a>
+        </li>
+        <li>
+          <a href="news.html">
+            <span data-en="News" data-kn="ಸುದ್ದಿ">News</span>
+          </a>
+        </li>
+        <li>
+          <a href="gallery.html">
+            <span data-en="Gallery" data-kn="ಗ್ಯಾಲರಿ">Gallery</span>
+          </a>
+        </li>
+        <!-- Dropdown 1: Programs -->
+        <li>
+          <a href="programs.html">
+            <span data-en="Programs" data-kn="ಕಾರ್ಯಕ್ರಮಗಳು">Programs</span>
+            <span class="arrow">▾</span>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="programs.html#education"><i class="fa fa-graduation-cap"></i> &nbsp;Education Support</a></li>
+            <li><a href="programs.html#health"><i class="fa fa-heartbeat"></i> &nbsp;Health &amp; Wellness</a></li>
+            <li><a href="programs.html#women"><i class="fa fa-female"></i> &nbsp;Women Empowerment</a></li>
+            <li><a href="programs.html#rural"><i class="fa fa-leaf"></i> &nbsp;Rural Development</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="members.html">
+            <span data-en="Members" data-kn="ಸದಸ್ಯರು">Members</span>
+          </a>
+        </li>
+        <!-- Dropdown 2: About -->
+        <li>
+          <a href="about.html">
+            <span data-en="About" data-kn="ನಮ್ಮ ಬಗ್ಗೆ">About</span>
+            <span class="arrow">▾</span>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="about.html#mission"><i class="fa fa-bullseye"></i> &nbsp;Our Mission</a></li>
+            <li><a href="members.html"><i class="fa fa-users"></i> &nbsp;Our Team</a></li>
+            <li><a href="about.html#reports"><i class="fa fa-file-alt"></i> &nbsp;Annual Reports</a></li>
+            <li><a href="about.html#partners"><i class="fa fa-handshake"></i> &nbsp;Partners &amp; Donors</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="contact.html">
+            <span data-en="Contact" data-kn="ಸಂಪರ್ಕ">Contact</span>
+          </a>
+        </li>
+      </ul>
+      <!-- Donate in Nav -->
+      <a href="#donate" class="btn btn-donate" data-url="#" style="margin:6px 0 6px 10px;padding:9px 20px;font-size:0.85rem;">
+        <i class="fa fa-heart"></i>&nbsp;
+        <span data-en="Donate Now" data-kn="ಇಂದೇ ದಾನ ಮಾಡಿ">Donate Now</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fa fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ====================================================
+     HERO SECTION
+===================================================== -->
+<section class="hero hero-ai" aria-label="Hero banner">
+  <!-- Two-layer crossfade slideshow -->
+  <div class="hero-bg hero-bg-a" id="heroBgA"></div>
+  <div class="hero-bg hero-bg-b" id="heroBgB"></div>
+  <!-- Dot indicators -->
+  <div class="hero-dots" id="heroDots"></div>
+  <div class="hero-overlay"></div>
+  <!-- Scan-line sweep -->
+  <div class="hero-scan"></div>
+  <!-- Starfield particles -->
+  <div class="hero-particles"></div>
+  <!-- AI aurora orbs -->
+  <div class="hero-orb hero-orb-1"></div>
+  <div class="hero-orb hero-orb-2"></div>
+  <div class="hero-orb hero-orb-3"></div>
+  <div class="hero-orb hero-orb-4"></div>
+  <div class="hero-orb hero-orb-5"></div>
+  <!-- Cyber mesh grid -->
+  <div class="hero-mesh"></div>
+  <div class="container">
+    <!-- Animated gradient border wrapper -->
+    <div class="hero-glass-wrap">
+      <div class="hero-content">
+        <span class="hero-badge">✦ Social Welfare Organisation</span>
+        <h1 class="hero-title">
+          <span data-en="Empowering Communities," data-kn="ಸಮುದಾಯಗಳನ್ನು">Empowering Communities,</span>
+          <span class="kn" data-en="Transforming Lives" data-kn="ಸಬಲಗೊಳಿಸುವ ಸಂಸ್ಥೆ">Transforming Lives</span>
+        </h1>
+        <p class="hero-subtitle"
+           data-en="Dedicated to serving the underprivileged through education, healthcare, and community development programs across Karnataka."
+           data-kn="ಶಿಕ್ಷಣ, ಆರೋಗ್ಯ ರಕ್ಷಣೆ ಮತ್ತು ಸಮುದಾಯ ಅಭಿವೃದ್ಧಿ ಕಾರ್ಯಕ್ರಮಗಳ ಮೂಲಕ ಕರ್ನಾಟಕದಾದ್ಯಂತ ಬಡವರ ಸೇವೆಗೆ ಮೀಸಲಾಗಿದ್ದೇವೆ.">
+          Dedicated to serving the underprivileged through education, healthcare,
+          and community development programs across Karnataka.
+        </p>
+        <div class="hero-actions">
+          <a href="about.html" class="btn btn-secondary">
+            <i class="fa fa-info-circle"></i>&nbsp;
+            <span data-en="Learn More" data-kn="ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ">Learn More</span>
+          </a>
+          <a href="#donate" class="btn btn-donate" data-url="#">
+            <i class="fa fa-hand-holding-heart"></i>&nbsp;
+            <span data-en="Donate Now" data-kn="ಇಂದೇ ದಾನ ಮಾಡಿ">Donate Now</span>
+          </a>
+          <a href="contact.html" class="btn" style="background:rgba(0,212,255,0.12);color:#a5f3fc;border:1px solid rgba(0,212,255,0.35);backdrop-filter:blur(8px);">
+            <i class="fa fa-phone"></i>&nbsp;
+            <span data-en="Contact Us" data-kn="ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ">Contact Us</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================
+     STATS BAR
+===================================================== -->
+<section class="stats-bar stats-bar-glass" aria-label="Impact statistics">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-value" data-count="10000" data-suffix="+">10,000+</div>
+        <div class="stat-label" data-en="Lives Impacted" data-kn="ಜೀವನ ಪ್ರಭಾವಿತ">Lives Impacted</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value" data-count="50" data-suffix="+">50+</div>
+        <div class="stat-label" data-en="Villages Covered" data-kn="ಗ್ರಾಮಗಳು ಆವರಿಸಿದೆ">Villages Covered</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value" data-count="200" data-suffix="+">200+</div>
+        <div class="stat-label" data-en="Volunteers" data-kn="ಸ್ವಯಂಸೇವಕರು">Volunteers</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value" data-count="15" data-suffix="">15</div>
+        <div class="stat-label" data-en="Years of Service" data-kn="ಸೇವೆಯ ವರ್ಷಗಳು">Years of Service</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================
+     FEATURES / SERVICES SECTION
+===================================================== -->
+<section class="features features-glass" aria-labelledby="featuresHeading">
+  <div class="container">
+    <h2 class="section-title" id="featuresHeading"
+        data-en="What We Do" data-kn="ನಾವು ಏನು ಮಾಡುತ್ತೇವೆ">What We Do</h2>
+    <p class="section-subtitle"
+       data-en="Our key programmes and services for the community"
+       data-kn="ಸಮುದಾಯಕ್ಕಾಗಿ ನಮ್ಮ ಪ್ರಮುಖ ಕಾರ್ಯಕ್ರಮಗಳು ಮತ್ತು ಸೇವೆಗಳು">
+      Our key programmes and services for the community
+    </p>
+    <div class="features-grid">
+      <div class="feature-card feature-card-glass">
+        <div class="feature-icon gi-cyan"><i class="fa fa-blog"></i></div>
+        <h3 class="feature-title"
+            data-en="Social Welfare Blog" data-kn="ಸಮಾಜ ಕಲ್ಯಾಣ ಬ್ಲಾಗ್">Social Welfare Blog</h3>
+        <p class="feature-desc"
+           data-en="Stay informed with our latest news, impact stories, and articles on social welfare initiatives."
+           data-kn="ಸಮಾಜ ಕಲ್ಯಾಣ ಉಪಕ್ರಮಗಳ ಇತ್ತೀಚಿನ ಸುದ್ದಿ, ಪ್ರಭಾವ ಕಥೆಗಳು ಮತ್ತು ಲೇಖನಗಳೊಂದಿಗೆ ಅಪ್-ಟು-ಡೇಟ್ ಆಗಿರಿ.">
+          Stay informed with our latest news, impact stories, and articles on social welfare initiatives.
+        </p>
+        <a href="blog.html" class="read-more" style="display:inline-flex;margin-top:14px;">
+          <span data-en="Read Blog" data-kn="ಬ್ಲಾಗ್ ಓದಿ">Read Blog</span> &rarr;
+        </a>
+      </div>
+      <div class="feature-card feature-card-glass">
+        <div class="feature-icon gi-teal"><i class="fa fa-map-marked-alt"></i></div>
+        <h3 class="feature-title"
+            data-en="Contact Us with Map" data-kn="ನಕ್ಷೆಯೊಂದಿಗೆ ಸಂಪರ್ಕ">Contact Us with Map</h3>
+        <p class="feature-desc"
+           data-en="Reach us easily using our contact form with live Google Map integration showing our office location."
+           data-kn="ನಮ್ಮ ಕಚೇರಿ ಸ್ಥಳ ತೋರಿಸುವ ಗೂಗಲ್ ನಕ್ಷೆ ಏಕೀಕರಣದೊಂದಿಗೆ ನಮ್ಮ ಸಂಪರ್ಕ ಫಾರ್ಮ್ ಮೂಲಕ ನಮ್ಮನ್ನು ಸುಲಭವಾಗಿ ತಲುಪಿ.">
+          Reach us easily using our contact form with live Google Map integration showing our office location.
+        </p>
+        <a href="contact.html" class="read-more" style="display:inline-flex;margin-top:14px;">
+          <span data-en="Get Directions" data-kn="ದಿಕ್ಕು ಪಡೆಯಿರಿ">Get Directions</span> &rarr;
+        </a>
+      </div>
+      <div class="feature-card feature-card-glass">
+        <div class="feature-icon gi-amber"><i class="fa fa-hand-holding-heart"></i></div>
+        <h3 class="feature-title"
+            data-en="Donate to Our Cause" data-kn="ನಮ್ಮ ಕಾರ್ಯಕ್ಕೆ ದಾನ ಮಾಡಿ">Donate to Our Cause</h3>
+        <p class="feature-desc"
+           data-en="Your contribution, big or small, helps us reach more lives. Donate securely online in just a few clicks."
+           data-kn="ನಿಮ್ಮ ದೊಡ್ಡ ಅಥವಾ ಸಣ್ಣ ಕೊಡುಗೆ ಹೆಚ್ಚು ಜನರನ್ನು ತಲುಪಲು ನಮಗೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ. ಕೆಲವೇ ಕ್ಲಿಕ್‌ಗಳಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿ ಆನ್‌ಲೈನ್ ದಾನ ಮಾಡಿ.">
+          Your contribution, big or small, helps us reach more lives. Donate securely online in just a few clicks.
+        </p>
+        <a href="#donate" class="read-more" style="display:inline-flex;margin-top:14px;">
+          <span data-en="Donate Now" data-kn="ಇಂದೇ ದಾನ ಮಾಡಿ">Donate Now</span> &rarr;
+        </a>
+      </div>
+      <div class="feature-card feature-card-glass">
+        <div class="feature-icon gi-sky"><i class="fa fa-search"></i></div>
+        <h3 class="feature-title"
+            data-en="Search Our Website" data-kn="ನಮ್ಮ ವೆಬ್‌ಸೈಟ್ ಹುಡುಕಿ">Search Our Website</h3>
+        <p class="feature-desc"
+           data-en="Quickly find articles, programs, events, and information using our integrated search feature."
+           data-kn="ನಮ್ಮ ಸಂಯೋಜಿತ ಹುಡುಕಾಟ ವೈಶಿಷ್ಟ್ಯ ಬಳಸಿ ಲೇಖನಗಳು, ಕಾರ್ಯಕ್ರಮಗಳು, ಈವೆಂಟ್‌ಗಳು ಮತ್ತು ಮಾಹಿತಿ ತ್ವರಿತವಾಗಿ ಹುಡುಕಿ.">
+          Quickly find articles, programs, events, and information using our integrated search feature.
+        </p>
+      </div>
+      <div class="feature-card feature-card-glass">
+        <div class="feature-icon gi-violet"><i class="fa fa-users"></i></div>
+        <h3 class="feature-title"
+            data-en="Meet Our Team" data-kn="ನಮ್ಮ ತಂಡವನ್ನು ಭೇಟಿ ಮಾಡಿ">Meet Our Team</h3>
+        <p class="feature-desc"
+           data-en="Learn about our dedicated board members, office bearers, and volunteers who power our mission."
+           data-kn="ನಮ್ಮ ಮಿಷನ್ ಅನ್ನು ಶಕ್ತಿ ನೀಡುವ ನಮ್ಮ ಮೀಸಲಾದ ಮಂಡಳಿ ಸದಸ್ಯರು, ಪದಾಧಿಕಾರಿಗಳು ಮತ್ತು ಸ್ವಯಂಸೇವಕರ ಬಗ್ಗೆ ತಿಳಿಯಿರಿ.">
+          Learn about our dedicated board members, office bearers, and volunteers who power our mission.
+        </p>
+        <a href="members.html" class="read-more" style="display:inline-flex;margin-top:14px;">
+          <span data-en="View Team" data-kn="ತಂಡ ನೋಡಿ">View Team</span> &rarr;
+        </a>
+      </div>
+      <div class="feature-card feature-card-glass">
+        <div class="feature-icon gi-purple"><i class="fa fa-images"></i></div>
+        <h3 class="feature-title"
+            data-en="Photo Gallery" data-kn="ಫೋಟೋ ಗ್ಯಾಲರಿ">Photo Gallery</h3>
+        <p class="feature-desc"
+           data-en="Browse photos from our events, camps, workshops and community programs across Karnataka."
+           data-kn="ಕರ್ನಾಟಕದಾದ್ಯಂತ ನಮ್ಮ ಕಾರ್ಯಕ್ರಮಗಳು, ಶಿಬಿರಗಳು, ಕಾರ್ಯಾಗಾರಗಳ ಫೋಟೋಗಳನ್ನು ನೋಡಿ.">
+          Browse photos from our events, camps, workshops and community programs across Karnataka.
+        </p>
+        <a href="gallery.html" class="read-more" style="display:inline-flex;margin-top:14px;">
+          <span data-en="View Gallery" data-kn="ಗ್ಯಾಲರಿ ನೋಡಿ">View Gallery</span> &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================
+     BLOG / NEWS SECTION
+===================================================== -->
+<section class="blog-section blog-section-glass" aria-labelledby="blogHeading">
+  <div class="container">
+    <h2 class="section-title" id="blogHeading"
+        data-en="Latest News &amp; Updates" data-kn="ಇತ್ತೀಚಿನ ಸುದ್ದಿ ಮತ್ತು ನವೀಕರಣಗಳು">Latest News &amp; Updates</h2>
+    <p class="section-subtitle"
+       data-en="Stories of impact from the field"
+       data-kn="ಕ್ಷೇತ್ರದಿಂದ ಪ್ರಭಾವದ ಕಥೆಗಳು">Stories of impact from the field</p>
+    <div class="blog-grid">
+      <article class="blog-card blog-card-glass">
+        <img src="Image/1.jfif" alt="Community Health Camp" loading="lazy" />
+        <div class="blog-card-body">
+          <div class="blog-date"><i class="fa fa-calendar"></i> May 20, 2026</div>
+          <h3 class="blog-card-title"
+              data-en="Community Health Camp – May 2026"
+              data-kn="ಸಮುದಾಯ ಆರೋಗ್ಯ ಶಿಬಿರ – ಮೇ ೨೦೨೬">Community Health Camp – May 2026</h3>
+          <p class="blog-card-excerpt"
+             data-en="Over 500 villagers benefited from our free health check-up camp organised in Tumkur district."
+             data-kn="ತುಮಕೂರು ಜಿಲ್ಲೆಯಲ್ಲಿ ಆಯೋಜಿಸಿದ ಉಚಿತ ಆರೋಗ್ಯ ಶಿಬಿರದಿಂದ ೫೦೦ ಗ್ರಾಮಸ್ಥರು ಪ್ರಯೋಜನ ಪಡೆದರು.">
+            Over 500 villagers benefited from our free health check-up camp organised in Tumkur district.
+          </p>
+          <a href="blog.html" class="read-more">
+            <span data-en="Read More" data-kn="ಇನ್ನಷ್ಟು ಓದಿ">Read More</span> &rarr;
+          </a>
+        </div>
+      </article>
+      <article class="blog-card blog-card-glass">
+        <img src="Image/2.jfif" alt="Scholarship Drive" loading="lazy" />
+        <div class="blog-card-body">
+          <div class="blog-date"><i class="fa fa-calendar"></i> April 15, 2026</div>
+          <h3 class="blog-card-title"
+              data-en="Scholarship Drive 2026"
+              data-kn="ವಿದ್ಯಾರ್ಥಿ ವೇತನ ಅಭಿಯಾನ ೨೦೨೬">Scholarship Drive 2026</h3>
+          <p class="blog-card-excerpt"
+             data-en="We awarded 80 merit-cum-need scholarships to deserving students from rural Karnataka."
+             data-kn="ಗ್ರಾಮೀಣ ಕರ್ನಾಟಕದ ಅರ್ಹ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ೮೦ ವಿದ್ಯಾರ್ಥಿ ವೇತನ ನೀಡಲಾಯಿತು.">
+            We awarded 80 merit-cum-need scholarships to deserving students from rural Karnataka.
+          </p>
+          <a href="blog.html" class="read-more">
+            <span data-en="Read More" data-kn="ಇನ್ನಷ್ಟು ಓದಿ">Read More</span> &rarr;
+          </a>
+        </div>
+      </article>
+      <article class="blog-card blog-card-glass">
+        <img src="Image/3.jfif" alt="Women's Workshop" loading="lazy" />
+        <div class="blog-card-body">
+          <div class="blog-date"><i class="fa fa-calendar"></i> March 8, 2026</div>
+          <h3 class="blog-card-title"
+              data-en="Women's Skill Development Workshop"
+              data-kn="ಮಹಿಳಾ ಕೌಶಲ್ಯ ಅಭಿವೃದ್ಧಿ ಕಾರ್ಯಾಗಾರ">Women's Skill Development Workshop</h3>
+          <p class="blog-card-excerpt"
+             data-en="On International Women's Day, we launched a tailoring &amp; digital literacy programme for 200 women."
+             data-kn="ಅಂತರ್ರಾಷ್ಟ್ರೀಯ ಮಹಿಳಾ ದಿನದಂದು ೨೦೦ ಮಹಿಳೆಯರಿಗೆ ಹೊಲಿಗೆ ಮತ್ತು ಡಿಜಿಟಲ್ ಕಾರ್ಯಕ್ರಮ ಆರಂಭಿಸಲಾಯಿತು.">
+            On International Women's Day, we launched a tailoring &amp; digital literacy programme for 200 women.
+          </p>
+          <a href="blog.html" class="read-more">
+            <span data-en="Read More" data-kn="ಇನ್ನಷ್ಟು ಓದಿ">Read More</span> &rarr;
+          </a>
+        </div>
+      </article>
+    </div>
+    <div style="text-align:center;margin-top:36px;">
+      <a href="news.html" class="btn btn-secondary">
+        <span data-en="View All News" data-kn="ಎಲ್ಲಾ ಸುದ್ದಿ ನೋಡಿ">View All News</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================
+     GALLERY PREVIEW
+===================================================== -->
+<section class="gallery-section gallery-section-glass" aria-labelledby="galleryHeading">
+  <div class="container">
+    <h2 class="section-title" id="galleryHeading"
+        data-en="Photo Gallery" data-kn="ಫೋಟೋ ಗ್ಯಾಲರಿ">Photo Gallery</h2>
+    <p class="section-subtitle"
+       data-en="Moments from our programmes and community events"
+       data-kn="ನಮ್ಮ ಕಾರ್ಯಕ್ರಮಗಳು ಮತ್ತು ಸಮುದಾಯ ಕಾರ್ಯಕ್ರಮಗಳ ಕ್ಷಣಗಳು">
+      Moments from our programmes and community events
+    </p>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="Image/1.jfif" alt="Health Camp" loading="lazy" />
+        <div class="gallery-overlay"><span data-en="Health Camp" data-kn="ಆರೋಗ್ಯ ಶಿಬಿರ">Health Camp</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="Image/2.jfif" alt="Scholarship Award" loading="lazy" />
+        <div class="gallery-overlay"><span data-en="Scholarship Award" data-kn="ವಿದ್ಯಾರ್ಥಿ ವೇತನ">Scholarship Award</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="Image/3.jfif" alt="Women's Workshop" loading="lazy" />
+        <div class="gallery-overlay"><span data-en="Women's Workshop" data-kn="ಮಹಿಳಾ ಕಾರ್ಯಾಗಾರ">Women's Workshop</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="Image/4.jfif" alt="Community Event" loading="lazy" />
+        <div class="gallery-overlay"><span data-en="Community Event" data-kn="ಸಮುದಾಯ ಕಾರ್ಯಕ್ರಮ">Community Event</span></div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:32px;">
+      <a href="gallery.html" class="btn btn-primary">
+        <span data-en="View Full Gallery" data-kn="ಸಂಪೂರ್ಣ ಗ್ಯಾಲರಿ ನೋಡಿ">View Full Gallery</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================
+     TEAM / MEMBERS PREVIEW
+===================================================== -->
+<section class="members-section members-section-glass" aria-labelledby="teamHeading">
+  <div class="container">
+    <h2 class="section-title" id="teamHeading"
+        data-en="Our Team" data-kn="ನಮ್ಮ ತಂಡ">Our Team</h2>
+    <p class="section-subtitle"
+       data-en="Dedicated individuals driving our mission forward"
+       data-kn="ನಮ್ಮ ಮಿಷನ್ ಅನ್ನು ಮುಂದೆ ಒಯ್ಯುವ ಮೀಸಲಾದ ವ್ಯಕ್ತಿಗಳು">
+      Dedicated individuals driving our mission forward
+    </p>
+    <div class="members-grid">
+      <div class="member-card member-card-glass">
+        <div class="member-img-wrap">
+          <img src="Image/1.jfif" alt="Dr. Firstname Lastname" loading="lazy" />
+          <span class="member-badge">President</span>
+        </div>
+        <div class="member-info">
+          <div class="member-name" data-en="Dr. Firstname Lastname" data-kn="ಡಾ. ಹೆಸರು ಕೊನೆಹೆಸರು">Dr. Firstname Lastname</div>
+          <div class="member-role" data-en="President" data-kn="ಅಧ್ಯಕ್ಷರು">President</div>
+        </div>
+      </div>
+      <div class="member-card member-card-glass">
+        <div class="member-img-wrap">
+          <img src="Image/2.jfif" alt="Mr. Firstname Lastname" loading="lazy" />
+          <span class="member-badge">Secretary</span>
+        </div>
+        <div class="member-info">
+          <div class="member-name" data-en="Mr. Firstname Lastname" data-kn="ಶ್ರೀ ಹೆಸರು ಕೊನೆಹೆಸರು">Mr. Firstname Lastname</div>
+          <div class="member-role" data-en="Secretary" data-kn="ಕಾರ್ಯದರ್ಶಿ">Secretary</div>
+        </div>
+      </div>
+      <div class="member-card member-card-glass">
+        <div class="member-img-wrap">
+          <img src="Image/3.jfif" alt="Mrs. Firstname Lastname" loading="lazy" />
+          <span class="member-badge">Treasurer</span>
+        </div>
+        <div class="member-info">
+          <div class="member-name" data-en="Mrs. Firstname Lastname" data-kn="ಶ್ರೀಮತಿ ಹೆಸರು ಕೊನೆಹೆಸರು">Mrs. Firstname Lastname</div>
+          <div class="member-role" data-en="Treasurer" data-kn="ಖಜಾಂಚಿ">Treasurer</div>
+        </div>
+      </div>
+      <div class="member-card member-card-glass">
+        <div class="member-img-wrap">
+          <img src="Image/4.jfif" alt="Mr. Firstname Lastname" loading="lazy" />
+          <span class="member-badge">Coordinator</span>
+        </div>
+        <div class="member-info">
+          <div class="member-name" data-en="Mr. Firstname Lastname" data-kn="ಶ್ರೀ ಹೆಸರು ಕೊನೆಹೆಸರು">Mr. Firstname Lastname</div>
+          <div class="member-role" data-en="Field Coordinator" data-kn="ಕ್ಷೇತ್ರ ಸಂಯೋಜಕ">Field Coordinator</div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:32px;">
+      <a href="members.html" class="btn btn-primary">
+        <span data-en="View All Members" data-kn="ಎಲ್ಲಾ ಸದಸ್ಯರನ್ನು ನೋಡಿ">View All Members</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================
+     DONATE BANNER
+===================================================== -->
+<section class="donate-banner donate-banner-glass" id="donate" aria-label="Donation call to action">
+  <div class="container">
+    <div class="donate-inner">
+      <h2 class="donate-title"
+          data-en="Make a Difference Today" data-kn="ಇಂದು ಬದಲಾವಣೆ ತನ್ನಿ">Make a Difference Today</h2>
+      <p class="donate-desc"
+         data-en="Your generous donation supports education, healthcare, and livelihood programs that uplift families across Karnataka."
+         data-kn="ನಿಮ್ಮ ಉದಾರ ದಾನ ಕರ್ನಾಟಕದಾದ್ಯಂತ ಕುಟುಂಬಗಳನ್ನು ಉದ್ಧರಿಸುವ ಶಿಕ್ಷಣ, ಆರೋಗ್ಯ ರಕ್ಷಣೆ ಮತ್ತು ಜೀವನೋಪಾಯ ಕಾರ್ಯಕ್ರಮಗಳನ್ನು ಬೆಂಬಲಿಸುತ್ತದೆ.">
+        Your generous donation supports education, healthcare, and livelihood programs
+        that uplift families across Karnataka.
+      </p>
+      <a class="btn btn-donate" data-url="#"
+         style="font-size:1.1rem;padding:16px 44px;">
+        <i class="fa fa-heart"></i>&nbsp;
+        <span data-en="Donate Now" data-kn="ಇಂದೇ ದಾನ ಮಾಡಿ">Donate Now</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================
+     CONTACT PREVIEW
+===================================================== -->
+<section class="contact-section contact-section-glass" aria-labelledby="contactHeading">
+  <div class="container">
+    <h2 class="section-title" id="contactHeading"
+        data-en="Get in Touch" data-kn="ಸಂಪರ್ಕದಲ್ಲಿರಿ">Get in Touch</h2>
+    <p class="section-subtitle"
+       data-en="We'd love to hear from you"
+       data-kn="ನಿಮ್ಮಿಂದ ಕೇಳಲು ನಾವು ಇಷ್ಟಪಡುತ್ತೇವೆ">We'd love to hear from you</p>
+    <div class="contact-grid">
+      <!-- Form -->
+      <div class="contact-form">
+        <h3 style="margin-bottom:20px;color:var(--dark);font-size:1.1rem;"
+            data-en="Send us a Message" data-kn="ನಮಗೆ ಸಂದೇಶ ಕಳುಹಿಸಿ">Send us a Message</h3>
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="cName" data-en="Full Name *" data-kn="ಪೂರ್ಣ ಹೆಸರು *">Full Name *</label>
+            <input type="text" id="cName" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="cPhone" data-en="Phone Number" data-kn="ಫೋನ್ ಸಂಖ್ಯೆ">Phone Number</label>
+            <input type="tel" id="cPhone" placeholder="+91 XXXXX XXXXX" />
+          </div>
+          <div class="form-group">
+            <label for="cEmail" data-en="Email Address *" data-kn="ಇಮೇಲ್ ವಿಳಾಸ *">Email Address *</label>
+            <input type="email" id="cEmail" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="cSubject" data-en="Subject" data-kn="ವಿಷಯ">Subject</label>
+            <select id="cSubject">
+              <option value="">— Select a topic —</option>
+              <option>General Enquiry</option>
+              <option>Donation / Funding</option>
+              <option>Volunteering</option>
+              <option>Media / Press</option>
+              <option>Partnership</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="cMsg" data-en="Message *" data-kn="ಸಂದೇಶ *">Message *</label>
+            <textarea id="cMsg" placeholder="Write your message here…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">
+            <i class="fa fa-paper-plane"></i>&nbsp;
+            <span data-en="Send Message" data-kn="ಸಂದೇಶ ಕಳುಹಿಸಿ">Send Message</span>
+          </button>
+        </form>
+      </div>
+      <!-- Map -->
+      <div class="map-wrap">
+        <!-- Replace the src below with your actual Google Maps embed URL (from config.py) -->
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.5849!2d77.5945!3d12.9716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDU4JzE3LjgiTiA3N8KwMzUnNDAuNiJF!5e0!3m2!1sen!2sin!4v1234567890"
+          allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="Organisation Location on Google Maps">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================
+     FOOTER
+===================================================== -->
+<footer>
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <div class="org-name" data-en="Your Organisation Name" data-kn="ನಿಮ್ಮ ಸಂಸ್ಥೆಯ ಹೆಸರು">Your Organisation Name</div>
+          <p data-en="Empowering communities and transforming lives through sustainable social welfare programmes across Karnataka since [Year]."
+             data-kn="[ವರ್ಷ]ದಿಂದ ಕರ್ನಾಟಕದಾದ್ಯಂತ ಸಮಾಜ ಕಲ್ಯಾಣ ಕಾರ್ಯಕ್ರಮಗಳ ಮೂಲಕ ಸಮುದಾಯಗಳನ್ನು ಸಬಲಗೊಳಿಸುವುದು.">
+            Empowering communities and transforming lives through sustainable social welfare
+            programmes across Karnataka since [Year].
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer-heading" data-en="Quick Links" data-kn="ತ್ವರಿತ ಲಿಂಕ್‌ಗಳು">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"   data-en="Home"     data-kn="ಮುಖಪುಟ">Home</a></li>
+            <li><a href="about.html"   data-en="About Us" data-kn="ನಮ್ಮ ಬಗ್ಗೆ">About Us</a></li>
+            <li><a href="programs.html" data-en="Programs" data-kn="ಕಾರ್ಯಕ್ರಮಗಳು">Programs</a></li>
+            <li><a href="gallery.html" data-en="Gallery"  data-kn="ಗ್ಯಾಲರಿ">Gallery</a></li>
+            <li><a href="news.html"    data-en="News"     data-kn="ಸುದ್ದಿ">News</a></li>
+            <li><a href="blog.html"    data-en="Blog"     data-kn="ಬ್ಲಾಗ್">Blog</a></li>
+            <li><a href="members.html" data-en="Members"  data-kn="ಸದಸ್ಯರು">Members</a></li>
+            <li><a href="contact.html" data-en="Contact"  data-kn="ಸಂಪರ್ಕ">Contact</a></li>
+          </ul>
+        </div>
+        <!-- Programs -->
+        <div>
+          <h4 class="footer-heading" data-en="Our Programs" data-kn="ನಮ್ಮ ಕಾರ್ಯಕ್ರಮಗಳು">Our Programs</h4>
+          <ul class="footer-links">
+            <li><a href="programs.html#education" data-en="Education Support"   data-kn="ಶಿಕ್ಷಣ ಬೆಂಬಲ">Education Support</a></li>
+            <li><a href="programs.html#health"    data-en="Health &amp; Wellness" data-kn="ಆರೋಗ್ಯ ಮತ್ತು ಸ್ವಾಸ್ಥ್ಯ">Health &amp; Wellness</a></li>
+            <li><a href="programs.html#women"     data-en="Women Empowerment"   data-kn="ಮಹಿಳಾ ಸಬಲೀಕರಣ">Women Empowerment</a></li>
+            <li><a href="programs.html#rural"     data-en="Rural Development"   data-kn="ಗ್ರಾಮೀಣ ಅಭಿವೃದ್ಧಿ">Rural Development</a></li>
+          </ul>
+        </div>
+        <!-- Contact -->
+        <div>
+          <h4 class="footer-heading" data-en="Contact Info" data-kn="ಸಂಪರ್ಕ ಮಾಹಿತಿ">Contact Info</h4>
+          <ul class="footer-contact">
+            <li>
+              <span class="icon"><i class="fa fa-map-marker-alt"></i></span>
+              <span data-en="123, Main Road, City Name, Karnataka – 560001"
+                    data-kn="೧೨೩, ಮುಖ್ಯ ರಸ್ತೆ, ನಗರ ಹೆಸರು, ಕರ್ನಾಟಕ – ೫೬೦೦೦೧">123, Main Road, City Name, Karnataka – 560001</span>
+            </li>
+            <li><span class="icon"><i class="fa fa-phone"></i></span> <a href="tel:+919999999999">+91 99999 99999</a></li>
+            <li><span class="icon"><i class="fa fa-envelope"></i></span> <a href="mailto:info@yourorganisation.org">info@yourorganisation.org</a></li>
+            <li><span class="icon"><i class="fa fa-globe"></i></span> <a href="#">www.yourorganisation.org</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2026 <span data-en="Your Organisation Name" data-kn="ನಿಮ್ಮ ಸಂಸ್ಥೆಯ ಹೆಸರು">Your Organisation Name</span>. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy.html" data-en="Privacy Policy" data-kn="ಗೌಪ್ಯತಾ ನೀತಿ">Privacy Policy</a>
+        <a href="terms.html"   data-en="Terms of Use"   data-kn="ಬಳಕೆಯ ನಿಯಮಗಳು">Terms of Use</a>
+        <a href="sitemap.html" data-en="Sitemap"         data-kn="ಸೈಟ್‌ಮ್ಯಾಪ್">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Image lightbox">
+  <button class="lightbox-close" id="lbClose" aria-label="Close lightbox">&#10005;</button>
+  <img id="lbImg" src="" alt="" />
+</div>
+
+<!-- Back to Top -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <i class="fa fa-chevron-up"></i>
+</button>
+
+<script src="script.js"></script>
+
+<!-- ── Hero Background Slideshow ─────────────────────────── -->
+<script>
+(function() {
+  const IMAGES = [
+    'Image/Background.jpg',
+    'Image/1.jfif',
+    'Image/2.jfif',
+    'Image/3.jfif',
+    'Image/4.jfif'
+  ];
+  const INTERVAL = 5000;  // ms between slides
+  const FADE_MS  = 1600;  // must match CSS transition
+
+  let current = 0;
+  let useA    = true;
+  let timer   = null;
+
+  const bgA    = document.getElementById('heroBgA');
+  const bgB    = document.getElementById('heroBgB');
+  const dotsEl = document.getElementById('heroDots');
+  if (!bgA || !bgB || !dotsEl) return;
+
+  // Pre-load images
+  IMAGES.forEach(src => { const img = new Image(); img.src = src; });
+
+  // Build dot indicators
+  dotsEl.innerHTML = IMAGES.map((_, i) =>
+    `<span class="hero-dot${i === 0 ? ' active' : ''}" data-idx="${i}"></span>`
+  ).join('');
+  dotsEl.querySelectorAll('.hero-dot').forEach(d =>
+    d.addEventListener('click', () => goTo(+d.dataset.idx))
+  );
+
+  // Initialise layers
+  bgA.style.backgroundImage = `url('${IMAGES[0]}')`;
+  bgA.style.opacity = '1';
+  bgB.style.backgroundImage = `url('${IMAGES[1]}')`;
+  bgB.style.opacity = '0';
+
+  function updateDots() {
+    dotsEl.querySelectorAll('.hero-dot').forEach((d, i) =>
+      d.classList.toggle('active', i === current)
+    );
+  }
+
+  function goTo(idx) {
+    const next  = (idx + IMAGES.length) % IMAGES.length;
+    if (next === current) return;
+    const front = useA ? bgA : bgB;
+    const back  = useA ? bgB : bgA;
+
+    back.style.backgroundImage = `url('${IMAGES[next]}')`;
+    back.style.transition  = `opacity ${FADE_MS}ms ease`;
+    front.style.transition = `opacity ${FADE_MS}ms ease`;
+    back.style.opacity  = '1';
+    front.style.opacity = '0';
+
+    useA    = !useA;
+    current = next;
+    updateDots();
+  }
+
+  function advance() { goTo((current + 1) % IMAGES.length); }
+
+  // Auto-slide
+  const restartTimer = () => { clearInterval(timer); timer = setInterval(advance, INTERVAL); };
+  restartTimer();
+
+  // Pause on mouse hover over hero
+  const heroSection = bgA.closest('.hero');
+  if (heroSection) {
+    heroSection.addEventListener('mouseenter', () => clearInterval(timer));
+    heroSection.addEventListener('mouseleave', restartTimer);
+  }
+})();
+</script>
+
+<!-- ═══════════════════════════════════════════════════════
+     DONATE MODAL
+════════════════════════════════════════════════════════ -->
+<div id="donateModal" style="
+  display:none;position:fixed;inset:0;z-index:9999;
+  background:rgba(0,0,0,0.72);backdrop-filter:blur(6px);
+  align-items:center;justify-content:center;padding:16px;">
+  <div style="
+    background:#fff;border-radius:20px;max-width:520px;width:100%;
+    box-shadow:0 20px 60px rgba(0,0,0,0.45);overflow:hidden;
+    animation:modalPop 0.28s cubic-bezier(.34,1.56,.64,1);">
+    <!-- Header -->
+    <div style="background:linear-gradient(135deg,#1a6b3c,#27ae60);padding:20px 24px;display:flex;align-items:center;justify-content:space-between;">
+      <div>
+        <div style="color:#fff;font-size:1.2rem;font-weight:700;"><i class="fa fa-hand-holding-heart" style="margin-right:8px;"></i>Donate &amp; Support Us</div>
+        <div style="color:rgba(255,255,255,0.82);font-size:0.82rem;margin-top:3px;">Every contribution makes a difference</div>
+      </div>
+      <button onclick="closeDonateModal()" style="background:rgba(255,255,255,0.18);border:none;color:#fff;width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1.1rem;display:flex;align-items:center;justify-content:center;">✕</button>
+    </div>
+    <!-- Body -->
+    <div style="padding:24px;">
+      <!-- QR Code -->
+      <div style="text-align:center;margin-bottom:20px;">
+        <div id="donateQRWrap" style="display:inline-block;padding:12px;border:2px dashed #27ae60;border-radius:14px;background:#f8fff9;">
+          <img id="donateQRImg" src="" alt="QR Code" style="width:160px;height:160px;object-fit:contain;display:none;border-radius:8px;"/>
+          <div id="donateQRPlaceholder" style="width:160px;height:160px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#aaa;font-size:0.82rem;">
+            <i class="fa fa-qrcode" style="font-size:3rem;margin-bottom:8px;color:#27ae60;opacity:0.5;"></i>
+            QR code not set
+          </div>
+        </div>
+        <div id="donateUpiId" style="margin-top:10px;font-size:0.9rem;font-weight:600;color:#1a6b3c;letter-spacing:0.5px;"></div>
+        <div style="font-size:0.75rem;color:#888;margin-top:2px;">Scan with any UPI app to pay</div>
+      </div>
+      <!-- Divider -->
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:18px;">
+        <div style="flex:1;height:1px;background:#e8e8e8;"></div>
+        <span style="font-size:0.78rem;color:#aaa;font-weight:600;">OR BANK TRANSFER</span>
+        <div style="flex:1;height:1px;background:#e8e8e8;"></div>
+      </div>
+      <!-- Bank Details -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;">
+        <div style="background:#f5f9ff;border-radius:10px;padding:12px 14px;">
+          <div style="font-size:0.72rem;color:#888;font-weight:600;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:4px;"><i class="fa fa-user" style="color:#3498db;margin-right:4px;"></i>Account Holder</div>
+          <div id="donateHolder" style="font-size:0.92rem;font-weight:700;color:#222;word-break:break-word;"></div>
+        </div>
+        <div style="background:#f5f9ff;border-radius:10px;padding:12px 14px;">
+          <div style="font-size:0.72rem;color:#888;font-weight:600;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:4px;"><i class="fa fa-university" style="color:#3498db;margin-right:4px;"></i>Bank Name</div>
+          <div id="donateBankName" style="font-size:0.92rem;font-weight:700;color:#222;word-break:break-word;"></div>
+        </div>
+        <div style="background:#f5f9ff;border-radius:10px;padding:12px 14px;">
+          <div style="font-size:0.72rem;color:#888;font-weight:600;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:4px;"><i class="fa fa-credit-card" style="color:#3498db;margin-right:4px;"></i>Account Number</div>
+          <div id="donateAccNo" style="font-size:0.92rem;font-weight:700;color:#222;letter-spacing:1px;word-break:break-word;"></div>
+        </div>
+        <div style="background:#f5f9ff;border-radius:10px;padding:12px 14px;">
+          <div style="font-size:0.72rem;color:#888;font-weight:600;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:4px;"><i class="fa fa-code-branch" style="color:#3498db;margin-right:4px;"></i>IFSC Code</div>
+          <div id="donateIfsc" style="font-size:0.92rem;font-weight:700;color:#222;letter-spacing:1px;word-break:break-word;"></div>
+        </div>
+      </div>
+      <!-- Copy button -->
+      <button onclick="copyBankDetails()" style="
+        margin-top:18px;width:100%;padding:11px;
+        background:linear-gradient(135deg,#1a6b3c,#27ae60);
+        color:#fff;border:none;border-radius:10px;font-weight:700;
+        font-size:0.9rem;cursor:pointer;letter-spacing:0.3px;
+        transition:opacity 0.2s;" onmouseover="this.style.opacity='0.88'" onmouseout="this.style.opacity='1'">
+        <i class="fa fa-copy" style="margin-right:8px;"></i>Copy Bank Details
+      </button>
+    </div>
+  </div>
+</div>
+
+<style>
+@keyframes modalPop {
+  from { opacity:0; transform:scale(0.88) translateY(20px); }
+  to   { opacity:1; transform:scale(1) translateY(0); }
+}
+</style>
+
+<script>
+// ── Donate Modal (Static version — hardcoded details) ────────
+var _donateConfig = {
+  donate_account_holder: 'Your Organisation Name',
+  donate_bank_name:      'State Bank of India',
+  donate_account_no:     '000000000000',
+  donate_ifsc:           'SBIN0000000',
+  donate_upi_id:         'yourorg@upi',
+  donate_qr_image:       ''
+};
+
+function openDonateModal() {
+  var modal = document.getElementById('donateModal');
+  modal.style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+  var cfg = _donateConfig;
+  var img = document.getElementById('donateQRImg');
+  var placeholder = document.getElementById('donateQRPlaceholder');
+  if (cfg.donate_qr_image) {
+    img.src = cfg.donate_qr_image;
+    img.style.display = 'block';
+    if (placeholder) placeholder.style.display = 'none';
+  } else {
+    img.style.display = 'none';
+    if (placeholder) placeholder.style.display = 'flex';
+  }
+  var upiEl = document.getElementById('donateUpiId');
+  if (upiEl) upiEl.textContent = cfg.donate_upi_id || '';
+  document.getElementById('donateHolder').textContent   = cfg.donate_account_holder || '—';
+  document.getElementById('donateBankName').textContent = cfg.donate_bank_name      || '—';
+  document.getElementById('donateAccNo').textContent    = cfg.donate_account_no     || '—';
+  document.getElementById('donateIfsc').textContent     = cfg.donate_ifsc           || '—';
+}
+
+function closeDonateModal() {
+  document.getElementById('donateModal').style.display = 'none';
+  document.body.style.overflow = '';
+}
+
+function copyBankDetails() {
+  const c = _donateConfig;
+  const text = [
+    'Account Holder : ' + (c.donate_account_holder || ''),
+    'Bank Name      : ' + (c.donate_bank_name      || ''),
+    'Account Number : ' + (c.donate_account_no     || ''),
+    'IFSC Code      : ' + (c.donate_ifsc           || ''),
+    'UPI ID         : ' + (c.donate_upi_id         || ''),
+  ].join('\n');
+  navigator.clipboard.writeText(text).then(() => {
+    const btn = event.currentTarget;
+    btn.innerHTML = '<i class="fa fa-check" style="margin-right:8px;"></i>Copied!';
+    setTimeout(() => { btn.innerHTML = '<i class="fa fa-copy" style="margin-right:8px;"></i>Copy Bank Details'; }, 2000);
+  });
+}
+
+// Close on backdrop click
+document.getElementById('donateModal').addEventListener('click', function(e) {
+  if (e.target === this) closeDonateModal();
+});
+
+// Hook all donate buttons to open modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('.btn-donate, [data-url="donate"], [data-url="#"]').forEach(btn => {
+    btn.addEventListener('click', function(e) {
+      e.preventDefault();
+      openDonateModal();
+    });
+  });
+});
+</script>
+</body>
+</html>

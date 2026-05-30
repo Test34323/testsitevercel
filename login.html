@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Login – Your Organisation Portal</title>
+  <link rel="stylesheet" href="dashboard.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+<div class="login-page">
+  <!-- Animated background shapes -->
+  <div class="login-bg-shapes">
+    <span></span><span></span><span></span>
+  </div>
+
+  <div class="login-card">
+    <!-- Logo -->
+    <div class="login-logo">
+      <div class="org-icon">
+        <img src="Logo/logo.png" alt="Logo"
+             style="width:100%;height:100%;border-radius:50%;object-fit:contain;"
+             onerror="this.parentElement.innerHTML='SW'"/>
+      </div>
+      <h2 data-en="Your Organisation Name" data-kn="ನಿಮ್ಮ ಸಂಸ್ಥೆಯ ಹೆಸರು">Your Organisation Name</h2>
+      <p data-en="Member Portal – Secure Login" data-kn="ಸದಸ್ಯ ಪೋರ್ಟಲ್ – ಸುರಕ್ಷಿತ ಲಾಗಿನ್">Member Portal – Secure Login</p>
+    </div>
+
+    <!-- Role Tabs -->
+    <div class="role-tabs" id="roleTabs">
+      <div class="role-tab active" data-role="admin" onclick="selectRole('admin',this)">
+        <div class="role-icon">🛡️</div>
+        <div class="role-name">Admin</div>
+        <div class="role-perm">Full Access</div>
+      </div>
+      <div class="role-tab" data-role="finance" onclick="selectRole('finance',this)">
+        <div class="role-icon">💰</div>
+        <div class="role-name">Finance</div>
+        <div class="role-perm">Edit Access</div>
+      </div>
+      <div class="role-tab" data-role="member" onclick="selectRole('member',this)">
+        <div class="role-icon">👤</div>
+        <div class="role-name">Member</div>
+        <div class="role-perm">View Only</div>
+      </div>
+    </div>
+
+    <!-- Error message -->
+    <div class="login-error" id="loginError"></div>
+
+    <!-- Login Form -->
+    <div style="background:#fff3cd;border:1px solid #ffc107;border-radius:8px;padding:12px 20px;margin:16px auto;max-width:400px;text-align:center;font-size:0.88rem;color:#856404;">
+  <i class="fa fa-info-circle"></i>
+  Login requires the Flask backend. This is a static preview only.
+</div>
+<form id="loginForm" onsubmit="doLogin(event)">
+      <input type="hidden" id="selectedRole" value="admin"/>
+
+      <div class="form-group">
+        <label class="form-label">Username</label>
+        <div class="input-group">
+          <i class="fa fa-user input-icon"></i>
+          <input type="text" id="username" class="form-input" placeholder="Enter your username" required autocomplete="username"/>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Password</label>
+        <div class="input-group" style="position:relative;">
+          <i class="fa fa-lock input-icon"></i>
+          <input type="password" id="password" class="form-input" placeholder="Enter your password" required autocomplete="current-password"/>
+          <button type="button" class="toggle-pwd" onclick="togglePwd()" id="pwdToggle" style="position:absolute;right:12px;top:50%;transform:translateY(-50%);">
+            <i class="fa fa-eye" id="eyeIcon"></i>
+          </button>
+        </div>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;">
+        <label style="display:flex;align-items:center;gap:7px;font-size:0.82rem;color:var(--text-light);cursor:pointer;">
+          <input type="checkbox" id="rememberMe" style="width:auto;accent-color:var(--primary);"/>
+          Remember me
+        </label>
+        <a href="#" style="font-size:0.82rem;color:var(--primary);font-weight:600;">Forgot password?</a>
+      </div>
+
+      <button type="submit" class="btn-login-submit" id="loginBtn">
+        <i class="fa fa-sign-in-alt"></i>&nbsp; Sign In
+      </button>
+    </form>
+
+    <div class="back-to-site">
+      <a href="index.html"><i class="fa fa-arrow-left"></i> Back to Website</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  function selectRole(role, el) {
+    document.querySelectorAll('.role-tab').forEach(t => t.classList.remove('active'));
+    el.classList.add('active');
+    document.getElementById('selectedRole').value = role;
+    document.getElementById('username').placeholder = 'Enter your username';
+  }
+
+  function togglePwd() {
+    const pwd = document.getElementById('password');
+    const icon = document.getElementById('eyeIcon');
+    if (pwd.type === 'password') {
+      pwd.type = 'text'; icon.className = 'fa fa-eye-slash';
+    } else {
+      pwd.type = 'password'; icon.className = 'fa fa-eye';
+    }
+  }
+
+  function doLogin(e) {
+    e.preventDefault();
+    var err = document.getElementById('loginError');
+    err.textContent = 'Login requires the Flask backend (app.py). This is a static preview — please run the full project to use the admin dashboard.';
+    err.classList.add('show');
+  }
+
+  // Prefill remembered username
+  window.addEventListener('load', () => {
+    const rem = localStorage.getItem('rememberedUser');
+    if (rem) {
+      document.getElementById('username').value = rem;
+      document.getElementById('rememberMe').checked = true;
+    }
+  });
+</script>
+</body>
+</html>

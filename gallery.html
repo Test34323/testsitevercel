@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Gallery – Your Organisation</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    .gallery-full-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+    @media(max-width:900px){.gallery-full-grid{grid-template-columns:repeat(3,1fr);}}
+    @media(max-width:600px){.gallery-full-grid{grid-template-columns:repeat(2,1fr);}}
+    @media(max-width:400px){.gallery-full-grid{grid-template-columns:1fr;}}
+    .filter-tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:36px;}
+    .filter-tab{padding:8px 22px;border-radius:50px;border:2px solid var(--border);
+      background:var(--white);cursor:pointer;font-size:0.88rem;font-weight:500;transition:var(--transition);}
+    .filter-tab.active,.filter-tab:hover{background:var(--primary);color:var(--white);border-color:var(--primary);}
+    .gallery-item{border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow);
+      cursor:pointer;position:relative;background:var(--off-white);}
+    .gallery-item img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;transition:transform .35s;}
+    .gallery-item:hover img{transform:scale(1.04);}
+    .gallery-overlay{position:absolute;bottom:0;left:0;right:0;padding:12px 14px;
+      background:linear-gradient(to top,rgba(0,0,0,.7),transparent);color:#fff;
+      font-size:0.82rem;font-weight:600;opacity:0;transition:opacity .25s;}
+    .gallery-item:hover .gallery-overlay{opacity:1;}
+    .gallery-cat-badge{position:absolute;top:8px;left:8px;background:var(--primary);color:#fff;
+      font-size:0.68rem;padding:2px 8px;border-radius:50px;font-weight:600;opacity:.9;}
+    #galleryMsg{text-align:center;padding:50px 20px;color:var(--text-light);grid-column:1/-1;}
+  </style>
+</head>
+<body>
+<div class="top-bar"><div class="container"><div class="top-bar-left">
+  <span><i class="fa fa-phone"></i> <span data-config="phone">+91 99999 99999</span></span>
+  <span><i class="fa fa-envelope"></i> <span data-config="email">info@yourorganisation.org</span></span>
+  <span><i class="fa fa-clock"></i> Mon–Sat: 9 AM – 6 PM</span>
+</div><div class="top-bar-right">
+  <div class="lang-toggle" id="langToggle"><span class="globe-icon">🌐</span>
+    <span id="langBadge" class="lang-badge">EN</span>
+    <span data-en="Kannada" data-kn="English">Kannada</span></div>
+</div></div></div>
+
+<header><div class="container"><div class="header-inner">
+  <div class="logo-wrap">
+    <div class="logo-placeholder"><img src="Logo/logo.png" alt="Logo" onerror="this.parentElement.innerHTML='<span>SW</span>'"/></div>
+    <div class="org-info">
+      <div class="org-name" data-en="Your Organisation Name" data-kn="ನಿಮ್ಮ ಸಂಸ್ಥೆಯ ಹೆಸರು">Your Organisation Name</div>
+      <div class="org-details"><span><i class="fa fa-map-marker-alt"></i> <span data-en="Karnataka" data-kn="ಕರ್ನಾಟಕ">Karnataka</span></span></div>
+    </div>
+  </div>
+  <div class="header-actions">
+    <form class="search-wrap" id="searchForm"><input type="search" id="searchInput" placeholder="Search…"/>
+    <button type="submit"><i class="fa fa-search"></i></button></form>
+    <a href="login.html" class="btn btn-login"><i class="fa fa-user"></i> Login</a>
+  </div>
+</div></div></header>
+
+<nav><div class="container"><div class="nav-inner">
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html"><i class="fa fa-home"></i> Home</a></li>
+    <li><a href="showcase.html">Showcase</a></li>
+    <li><a href="news.html">News</a></li>
+    <li><a href="gallery.html" class="active">Gallery</a></li>
+    <li><a href="programs.html">Programs<span class="arrow">▾</span></a>
+      <ul class="dropdown-menu">
+        <li><a href="programs.html#education">Education Support</a></li>
+        <li><a href="programs.html#health">Health &amp; Wellness</a></li>
+        <li><a href="programs.html#women">Women Empowerment</a></li>
+        <li><a href="programs.html#rural">Rural Development</a></li>
+      </ul></li>
+    <li><a href="members.html">Members</a></li>
+    <li><a href="about.html">About<span class="arrow">▾</span></a>
+      <ul class="dropdown-menu">
+        <li><a href="about.html#mission">Our Mission</a></li>
+        <li><a href="members.html">Our Team</a></li>
+        <li><a href="about.html#reports">Annual Reports</a></li>
+      </ul></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="index.html#donate" class="btn btn-donate" style="margin:6px 0 6px 10px;padding:9px 20px;font-size:0.85rem;"><i class="fa fa-heart"></i> Donate</a>
+  <button class="hamburger" id="hamburger"><i class="fa fa-bars"></i></button>
+</div></div></nav>
+
+<section class="page-banner">
+  <h1 data-en="Photo Gallery" data-kn="ಚಿತ್ರ ಗ್ಯಾಲರಿ">Photo Gallery</h1>
+  <p data-en="Moments from our work across Karnataka" data-kn="ಕರ್ನಾಟಕದಾದ್ಯಂತ ನಮ್ಮ ಕೆಲಸದ ಕ್ಷಣಗಳು">Moments from our work across Karnataka</p>
+  <div class="breadcrumb"><a href="index.html">Home</a> › <span data-en="Gallery" data-kn="ಗ್ಯಾಲರಿ">Gallery</span></div>
+</section>
+
+<section style="padding:60px 0;background:var(--white);">
+  <div class="container">
+    <!-- Category filter tabs -->
+    <div class="filter-tabs" id="galCatTabs">
+      <button class="filter-tab active" data-cat="">All Photos</button>
+    </div>
+    <!-- Photo count -->
+    <p id="galPhotoCount" style="text-align:center;font-size:0.84rem;color:var(--text-light);margin-bottom:24px;"></p>
+    <!-- Grid -->
+    <div class="gallery-full-grid" id="galleryGrid">
+      <div id="galleryMsg"><i class="fa fa-spinner fa-spin" style="font-size:2rem;opacity:.4;margin-bottom:12px;display:block;"></i> Loading gallery…</div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Image lightbox">
+  <button class="lightbox-close" id="lbClose" aria-label="Close">&times;</button>
+  <button id="lbPrev" style="position:fixed;left:20px;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.5);color:#fff;border:none;font-size:2rem;width:46px;height:46px;border-radius:50%;cursor:pointer;z-index:10001;">&#8249;</button>
+  <img id="lbImg" src="" alt="" style="max-width:90vw;max-height:85vh;border-radius:12px;box-shadow:0 8px 40px rgba(0,0,0,.6);"/>
+  <div id="lbCaption" style="position:fixed;bottom:30px;left:50%;transform:translateX(-50%);color:#fff;font-size:0.92rem;font-weight:600;background:rgba(0,0,0,.55);padding:8px 22px;border-radius:50px;max-width:80vw;text-align:center;"></div>
+  <button id="lbNext" style="position:fixed;right:20px;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.5);color:#fff;border:none;font-size:2rem;width:46px;height:46px;border-radius:50%;cursor:pointer;z-index:10001;">&#8250;</button>
+</div>
+
+<footer>
+  <div class="footer-top"><div class="container"><div class="footer-grid">
+    <div class="footer-brand">
+      <div class="org-name">Your Organisation Name</div>
+      <p>Empowering communities across Karnataka.</p>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div><h4 class="footer-heading">Quick Links</h4><ul class="footer-links">
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li>
+    </ul></div>
+    <div><h4 class="footer-heading">Programs</h4><ul class="footer-links">
+      <li><a href="programs.html#education">Education</a></li><li><a href="programs.html#health">Health</a></li>
+      <li><a href="programs.html#women">Women Empowerment</a></li><li><a href="programs.html#rural">Rural Development</a></li>
+    </ul></div>
+    <div><h4 class="footer-heading">Contact</h4><ul class="footer-contact">
+      <li><span class="icon"><i class="fa fa-phone"></i></span> <span data-config="phone">+91 99999 99999</span></li>
+      <li><span class="icon"><i class="fa fa-envelope"></i></span> <span data-config="email">info@yourorganisation.org</span></li>
+    </ul></div>
+  </div></div></div>
+  <div class="footer-bottom"><div class="container"><p>© 2026 <span class="org-name">Your Organisation Name</span>. All rights reserved.</p></div></div>
+</footer>
+<button class="back-to-top" id="backToTop"><i class="fa fa-chevron-up"></i></button>
+<script src="script.js"></script>
+
+</body></html>

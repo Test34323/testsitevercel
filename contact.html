@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Contact Us – Your Organisation</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+<div class="top-bar"><div class="container"><div class="top-bar-left">
+  <span><i class="fa fa-phone"></i> <span data-config="phone">+91 99999 99999</span></span>
+  <span><i class="fa fa-envelope"></i> <span data-config="email">info@yourorganisation.org</span></span>
+  <span><i class="fa fa-clock"></i> Mon–Sat: 9 AM – 6 PM</span>
+</div><div class="top-bar-right">
+  <div class="lang-toggle" id="langToggle"><span class="globe-icon">🌐</span>
+    <span id="langBadge" class="lang-badge">EN</span>
+    <span data-en="Kannada" data-kn="English">Kannada</span></div>
+</div></div></div>
+<header><div class="container"><div class="header-inner">
+  <div class="logo-wrap">
+    <div class="logo-placeholder"><img src="Logo/logo.png" alt="Logo" onerror="this.parentElement.innerHTML='<span>SW</span>'"/></div>
+    <div class="org-info"><div class="org-name" data-en="Your Organisation Name" data-kn="ನಿಮ್ಮ ಸಂಸ್ಥೆಯ ಹೆಸರು">Your Organisation Name</div>
+    <div class="org-details"><span><i class="fa fa-map-marker-alt"></i> 123, Main Road, Karnataka</span></div></div>
+  </div>
+  <div class="header-actions">
+    <form class="search-wrap" id="searchForm"><input type="search" id="searchInput" placeholder="Search…"/>
+    <button type="submit"><i class="fa fa-search"></i></button></form>
+    <a href="login.html" class="btn btn-login"><i class="fa fa-user"></i> Login</a>
+  </div>
+</div></div></header>
+<nav><div class="container"><div class="nav-inner">
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html"><i class="fa fa-home"></i> Home</a></li>
+    <li><a href="showcase.html">Showcase</a></li>
+    <li><a href="news.html">News</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="programs.html">Programs<span class="arrow">▾</span></a>
+      <ul class="dropdown-menu">
+        <li><a href="programs.html#education">Education Support</a></li>
+        <li><a href="programs.html#health">Health &amp; Wellness</a></li>
+        <li><a href="programs.html#women">Women Empowerment</a></li>
+        <li><a href="programs.html#rural">Rural Development</a></li>
+      </ul></li>
+    <li><a href="members.html">Members</a></li>
+    <li><a href="about.html">About<span class="arrow">▾</span></a>
+      <ul class="dropdown-menu">
+        <li><a href="about.html#mission">Our Mission</a></li>
+        <li><a href="members.html">Our Team</a></li>
+        <li><a href="about.html#reports">Annual Reports</a></li>
+      </ul></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+  <a href="index.html#donate" class="btn btn-donate" style="margin:6px 0 6px 10px;padding:9px 20px;font-size:0.85rem;"><i class="fa fa-heart"></i> Donate</a>
+  <button class="hamburger" id="hamburger"><i class="fa fa-bars"></i></button>
+</div></div></nav>
+<section class="page-banner">
+  <h1 data-en="Contact Us" data-kn="ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ">Contact Us</h1>
+  <p data-en="We'd love to hear from you" data-kn="ನಿಮ್ಮಿಂದ ಕೇಳಲು ನಾವು ಇಷ್ಟಪಡುತ್ತೇವೆ">We'd love to hear from you</p>
+  <div class="breadcrumb"><a href="index.html">Home</a> › <span>Contact</span></div>
+</section>
+<!-- Contact Info Cards -->
+<section style="padding:50px 0 0;background:var(--white);">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-bottom:50px;">
+      <div style="text-align:center;padding:28px 16px;background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:var(--white);border-radius:var(--radius-lg);">
+        <i class="fa fa-map-marker-alt" style="font-size:2rem;margin-bottom:12px;"></i>
+        <h4 style="margin-bottom:8px;" data-en="Address" data-kn="ವಿಳಾಸ">Address</h4>
+        <p style="font-size:0.82rem;opacity:0.9;" data-en="123, Main Road, City Name, Karnataka – 560001" data-kn="೧೨೩, ಮುಖ್ಯ ರಸ್ತೆ, ನಗರ, ಕರ್ನಾಟಕ – ೫೬೦೦೦೧">123, Main Road, City Name, Karnataka – 560001</p>
+      </div>
+      <div style="text-align:center;padding:28px 16px;background:linear-gradient(135deg,var(--secondary),#0d4f2a);color:var(--white);border-radius:var(--radius-lg);">
+        <i class="fa fa-phone" style="font-size:2rem;margin-bottom:12px;"></i>
+        <h4 style="margin-bottom:8px;" data-en="Phone" data-kn="ಫೋನ್">Phone</h4>
+        <p style="font-size:0.82rem;opacity:0.9;"><a href="tel:+919999999999" style="color:inherit;">+91 99999 99999</a></p>
+      </div>
+      <div style="text-align:center;padding:28px 16px;background:linear-gradient(135deg,var(--accent),#e67e22);color:var(--white);border-radius:var(--radius-lg);">
+        <i class="fa fa-envelope" style="font-size:2rem;margin-bottom:12px;"></i>
+        <h4 style="margin-bottom:8px;" data-en="Email" data-kn="ಇಮೇಲ್">Email</h4>
+        <p style="font-size:0.82rem;opacity:0.9;"><a href="mailto:info@yourorganisation.org" style="color:inherit;">info@yourorganisation.org</a></p>
+      </div>
+      <div style="text-align:center;padding:28px 16px;background:linear-gradient(135deg,#2980b9,#1a5276);color:var(--white);border-radius:var(--radius-lg);">
+        <i class="fa fa-clock" style="font-size:2rem;margin-bottom:12px;"></i>
+        <h4 style="margin-bottom:8px;" data-en="Office Hours" data-kn="ಕಚೇರಿ ಸಮಯ">Office Hours</h4>
+        <p style="font-size:0.82rem;opacity:0.9;" data-en="Mon–Sat: 9 AM – 6 PM" data-kn="ಸೋಮ–ಶನಿ: ಬೆ ೯ – ಸಂ ೬">Mon–Sat: 9 AM – 6 PM</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Form + Map -->
+<section class="contact-section" style="padding:0 0 70px;">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-form">
+        <h3 style="margin-bottom:20px;color:var(--dark);" data-en="Send us a Message" data-kn="ನಮಗೆ ಸಂದೇಶ ಕಳುಹಿಸಿ">Send us a Message</h3>
+        <form id="contactForm" novalidate onsubmit="submitContactForm(event)">
+          <div id="contactFormMsg" style="display:none;margin-bottom:14px;padding:12px 16px;border-radius:8px;font-size:0.88rem;font-weight:600;"></div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+            <div class="form-group"><label>Full Name *</label><input type="text" id="cf-name" placeholder="Your full name" required/></div>
+            <div class="form-group"><label>Phone Number</label><input type="tel" id="cf-phone" placeholder="+91 XXXXX XXXXX"/></div>
+          </div>
+          <div class="form-group"><label>Email Address *</label><input type="email" id="cf-email" placeholder="your@email.com" required/></div>
+          <div class="form-group"><label>Subject</label>
+            <select id="cf-subject">
+              <option value="">— Select a topic —</option>
+              <option>General Enquiry</option><option>Donation / Funding</option>
+              <option>Volunteering</option><option>Media / Press</option><option>Partnership</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Message *</label>
+            <textarea id="cf-message" placeholder="Write your message here…" required style="min-height:140px;"></textarea>
+          </div>
+          <button type="submit" id="cfSubmitBtn" class="btn btn-primary" style="width:100%;">
+            <i class="fa fa-paper-plane"></i>&nbsp;
+            <span data-en="Send Message" data-kn="ಸಂದೇಶ ಕಳುಹಿಸಿ">Send Message</span>
+          </button>
+        </form>
+        <script>
+function submitContactForm(event) {
+  event.preventDefault();
+  var form = document.getElementById('contactForm');
+  var name    = (form.querySelector('#name')    || {value:''}).value;
+  var email   = (form.querySelector('#email')   || {value:''}).value;
+  var subject = (form.querySelector('#subject') || {value:''}).value;
+  var message = (form.querySelector('#message') || {value:''}).value;
+  var mailto  = 'mailto:info@yourorganisation.org'
+    + '?subject=' + encodeURIComponent(subject || 'Message from ' + name)
+    + '&body='    + encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
+  window.location.href = mailto;
+  var btn = form.querySelector('button[type=submit]');
+  if(btn){ btn.textContent = '✓ Opening email client…'; btn.disabled = true; }
+}
+</script>
+      </div>
+      <div class="map-wrap">
+        <!-- REPLACE the src URL below with your actual Google Maps embed URL from config.py -->
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.5849!2d77.5945!3d12.9716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDU4JzE3LjgiTiA3N8KwMzUnNDAuNiJF!5e0!3m2!1sen!2sin!4v1234567890"
+          allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="Our Location on Google Maps" style="min-height:450px;">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="footer-top"><div class="container"><div class="footer-grid">
+    <div class="footer-brand"><div class="org-name">Your Organisation Name</div><p>Empowering communities across Karnataka.</p>
+      <div class="footer-social"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a></div>
+    </div>
+    <div><h4 class="footer-heading">Quick Links</h4><ul class="footer-links">
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li>
+    </ul></div>
+    <div><h4 class="footer-heading">Programs</h4><ul class="footer-links">
+      <li><a href="programs.html#education">Education</a></li><li><a href="programs.html#health">Health</a></li>
+    </ul></div>
+    <div><h4 class="footer-heading">Contact</h4><ul class="footer-contact">
+      <li><span class="icon"><i class="fa fa-phone"></i></span> <span data-config="phone">+91 99999 99999</span></li>
+      <li><span class="icon"><i class="fa fa-envelope"></i></span> <span data-config="email">info@yourorganisation.org</span></li>
+    </ul></div>
+  </div></div></div>
+  <div class="footer-bottom"><div class="container"><p>© 2026 <span class="org-name">Your Organisation Name</span>. All rights reserved.</p></div></div>
+</footer>
+<button class="back-to-top" id="backToTop"><i class="fa fa-chevron-up"></i></button>
+<script src="script.js"></script>
+</body></html>

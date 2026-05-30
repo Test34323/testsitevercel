@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Programs – Your Organisation</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+<div class="top-bar"><div class="container"><div class="top-bar-left">
+  <span><i class="fa fa-phone"></i> <span data-config="phone">+91 99999 99999</span></span>
+</div><div class="top-bar-right">
+  <div class="lang-toggle" id="langToggle"><span class="globe-icon">🌐</span>
+    <span id="langBadge" class="lang-badge">EN</span>
+    <span data-en="Kannada" data-kn="English">Kannada</span></div>
+</div></div></div>
+<header><div class="container"><div class="header-inner">
+  <div class="logo-wrap">
+    <div class="logo-placeholder"><img src="Logo/logo.png" alt="Logo" onerror="this.parentElement.innerHTML='<span>SW</span>'"/></div>
+    <div class="org-info"><div class="org-name" data-en="Your Organisation Name" data-kn="ನಿಮ್ಮ ಸಂಸ್ಥೆಯ ಹೆಸರು">Your Organisation Name</div></div>
+  </div>
+  <div class="header-actions">
+    <form class="search-wrap" id="searchForm"><input type="search" id="searchInput" placeholder="Search…"/>
+    <button type="submit"><i class="fa fa-search"></i></button></form>
+    <a href="login.html" class="btn btn-login"><i class="fa fa-user"></i> Login</a>
+  </div>
+</div></div></header>
+<nav><div class="container"><div class="nav-inner">
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html"><i class="fa fa-home"></i> Home</a></li>
+    <li><a href="showcase.html">Showcase</a></li>
+    <li><a href="news.html">News</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="programs.html" class="active">Programs<span class="arrow">▾</span></a>
+      <ul class="dropdown-menu">
+        <li><a href="#education">Education Support</a></li>
+        <li><a href="#health">Health &amp; Wellness</a></li>
+        <li><a href="#women">Women Empowerment</a></li>
+        <li><a href="#rural">Rural Development</a></li>
+      </ul></li>
+    <li><a href="members.html">Members</a></li>
+    <li><a href="about.html">About<span class="arrow">▾</span></a>
+      <ul class="dropdown-menu">
+        <li><a href="about.html#mission">Our Mission</a></li>
+        <li><a href="members.html">Our Team</a></li>
+        <li><a href="about.html#reports">Annual Reports</a></li>
+      </ul></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="index.html#donate" class="btn btn-donate" style="margin:6px 0 6px 10px;padding:9px 20px;font-size:0.85rem;"><i class="fa fa-heart"></i> Donate</a>
+  <button class="hamburger" id="hamburger"><i class="fa fa-bars"></i></button>
+</div></div></nav>
+<section class="page-banner">
+  <h1 data-en="Our Programs" data-kn="ನಮ್ಮ ಕಾರ್ಯಕ್ರಮಗಳು">Our Programs</h1>
+  <p data-en="Sustainable initiatives creating lasting change" data-kn="ಶಾಶ್ವತ ಬದಲಾವಣೆ ಸೃಷ್ಟಿಸುವ ಸುಸ್ಥಿರ ಉಪಕ್ರಮಗಳು">Sustainable initiatives creating lasting change</p>
+  <div class="breadcrumb"><a href="index.html">Home</a> › <span>Programs</span></div>
+</section>
+<!-- Programs Dynamic -->
+<section style="padding:70px 0;background:var(--white);" id="programs-content">
+  <div class="container">
+    <!-- Category filter tabs -->
+    <div id="progCatTabs" style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:40px;"></div>
+    <div id="programsDynamic" style="display:none;">
+      <div style="text-align:center;padding:60px 20px;color:var(--text-light);">
+        <i class="fa fa-spinner fa-spin" style="font-size:2rem;margin-bottom:16px;display:block;"></i>Loading programs...
+      </div>
+    </div>
+    <!-- Static fallback anchors preserved -->
+    <div id="programsStatic">
+      <span id="education"></span><span id="health"></span><span id="women"></span><span id="rural"></span>
+      <p style="text-align:center;color:var(--text-light);padding:40px;">Program details loading...</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-top"><div class="container"><div class="footer-grid">
+    <div class="footer-brand"><div class="org-name">Your Organisation Name</div><p>Empowering communities across Karnataka.</p>
+      <div class="footer-social"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a></div>
+    </div>
+    <div><h4 class="footer-heading">Quick Links</h4><ul class="footer-links">
+      <li><a href="index.html">Home</a></li><li><a href="programs.html">Programs</a></li>
+      <li><a href="members.html">Members</a></li><li><a href="contact.html">Contact</a></li>
+    </ul></div>
+    <div><h4 class="footer-heading">Programs</h4><ul class="footer-links">
+      <li><a href="#education">Education</a></li><li><a href="#health">Health</a></li>
+      <li><a href="#women">Women</a></li><li><a href="#rural">Rural</a></li>
+    </ul></div>
+    <div><h4 class="footer-heading">Contact</h4><ul class="footer-contact">
+      <li><span class="icon"><i class="fa fa-phone"></i></span> <span data-config="phone">+91 99999 99999</span></li>
+      <li><span class="icon"><i class="fa fa-envelope"></i></span> <span data-config="email">info@yourorganisation.org</span></li>
+    </ul></div>
+  </div></div></div>
+  <div class="footer-bottom"><div class="container"><p>© 2026 Your Organisation Name. All rights reserved.</p></div></div>
+</footer>
+<button class="back-to-top" id="backToTop"><i class="fa fa-chevron-up"></i></button>
+<script src="script.js"></script>
+</body></html>

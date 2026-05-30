@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Showcase – Your Organisation</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+<div class="top-bar"><div class="container"><div class="top-bar-left">
+  <span><i class="fa fa-phone"></i> <span data-config="phone">+91 99999 99999</span></span>
+</div><div class="top-bar-right">
+  <div class="lang-toggle" id="langToggle"><span class="globe-icon">🌐</span>
+    <span id="langBadge" class="lang-badge">EN</span>
+    <span data-en="Kannada" data-kn="English">Kannada</span></div>
+</div></div></div>
+<header><div class="container"><div class="header-inner">
+  <div class="logo-wrap">
+    <div class="logo-placeholder"><img src="Logo/logo.png" alt="Logo" onerror="this.parentElement.innerHTML='<span>SW</span>'"/></div>
+    <div class="org-info"><div class="org-name" data-en="Your Organisation Name" data-kn="ನಿಮ್ಮ ಸಂಸ್ಥೆಯ ಹೆಸರು">Your Organisation Name</div></div>
+  </div>
+  <div class="header-actions">
+    <form class="search-wrap" id="searchForm"><input type="search" id="searchInput" placeholder="Search…"/>
+    <button type="submit"><i class="fa fa-search"></i></button></form>
+    <a href="login.html" class="btn btn-login"><i class="fa fa-user"></i> Login</a>
+  </div>
+</div></div></header>
+<nav><div class="container"><div class="nav-inner">
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html"><i class="fa fa-home"></i> Home</a></li>
+    <li><a href="showcase.html" class="active">Showcase</a></li>
+    <li><a href="news.html">News</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="programs.html">Programs<span class="arrow">▾</span></a>
+      <ul class="dropdown-menu">
+        <li><a href="programs.html#education">Education Support</a></li>
+        <li><a href="programs.html#health">Health &amp; Wellness</a></li>
+        <li><a href="programs.html#women">Women Empowerment</a></li>
+        <li><a href="programs.html#rural">Rural Development</a></li>
+      </ul></li>
+    <li><a href="members.html">Members</a></li>
+    <li><a href="about.html">About<span class="arrow">▾</span></a>
+      <ul class="dropdown-menu">
+        <li><a href="about.html#mission">Our Mission</a></li>
+        <li><a href="members.html">Our Team</a></li>
+        <li><a href="about.html#reports">Annual Reports</a></li>
+      </ul></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="index.html#donate" class="btn btn-donate" style="margin:6px 0 6px 10px;padding:9px 20px;font-size:0.85rem;"><i class="fa fa-heart"></i> Donate</a>
+  <button class="hamburger" id="hamburger"><i class="fa fa-bars"></i></button>
+</div></div></nav>
+<section class="page-banner">
+  <h1 data-en="Showcase" data-kn="ಪ್ರದರ್ಶನ">Showcase</h1>
+  <p data-en="Our achievements and highlighted programmes" data-kn="ನಮ್ಮ ಸಾಧನೆಗಳು ಮತ್ತು ಪ್ರಮುಖ ಕಾರ್ಯಕ್ರಮಗಳು">Our achievements and highlighted programmes</p>
+  <div class="breadcrumb"><a href="index.html">Home</a> › <span>Showcase</span></div>
+</section>
+<!-- Impact Showcase -->
+<section style="padding:70px 0;background:var(--white);">
+  <div class="container">
+    <h2 class="section-title" data-en="Our Impact Stories" data-kn="ನಮ್ಮ ಪ್ರಭಾವದ ಕಥೆಗಳು">Our Impact Stories</h2>
+    <p class="section-subtitle" data-en="Real change, real lives" data-kn="ನಿಜವಾದ ಬದಲಾವಣೆ, ನಿಜವಾದ ಜೀವನ">Real change, real lives</p>
+    <div id="showcaseDynamic" style="display:none;">
+      <div style="text-align:center;padding:60px 20px;color:var(--text-light);">
+        <i class="fa fa-spinner fa-spin" style="font-size:2rem;margin-bottom:16px;display:block;"></i>Loading showcase...
+      </div>
+    </div>
+    <!-- Static fallback -->
+    <div id="showcaseStatic">
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;margin-bottom:60px;">
+  <div><img src="Image/2.jfif" alt="" style="border-radius:var(--radius-lg);box-shadow:var(--shadow);width:100%;" loading="lazy"/></div>
+  <div>
+    <span style="background:var(--accent);color:var(--dark);padding:3px 12px;border-radius:20px;font-size:0.78rem;font-weight:700;">Featured</span>
+    <h3 style="font-size:1.8rem;color:var(--dark);margin:14px 0 16px;">Building Tomorrow's Leaders</h3>
+    <p style="color:var(--text-light);line-height:1.8;margin-bottom:16px;">Through our flagship education programme, we have supported over 800 students from marginalised communities to pursue higher education.</p>
+    <div style="display:flex;gap:24px;margin-top:24px;">
+      <div style="text-align:center;">
+        <div style="font-size:2rem;font-weight:700;color:var(--primary);">800+</div>
+        <div style="font-size:0.82rem;color:var(--text-light);">Students Supported</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="features-grid">
+<div class="feature-card">
+  <img src="Image/1.jfif" alt="" style="width:100%;height:140px;object-fit:cover;border-radius:10px;margin-bottom:16px;" loading="lazy"/>
+  <h3 class="feature-title">Free Eye Camp 2025</h3>
+  <p class="feature-desc">1,200 patients screened; 80 cataract surgeries performed free of cost.</p>
+  <p style="font-size:1.1rem;font-weight:700;color:var(--primary);margin-top:8px;">1,200 Patients Screened</p>
+</div>
+<div class="feature-card">
+  <img src="Image/3.jfif" alt="" style="width:100%;height:140px;object-fit:cover;border-radius:10px;margin-bottom:16px;" loading="lazy"/>
+  <h3 class="feature-title">Digital Literacy Drive</h3>
+  <p class="feature-desc">500 rural youth trained in basic computing and online skills over 3 months.</p>
+  <p style="font-size:1.1rem;font-weight:700;color:var(--primary);margin-top:8px;">500 Youth Trained</p>
+</div>
+<div class="feature-card">
+  <img src="Image/4.jfif" alt="" style="width:100%;height:140px;object-fit:cover;border-radius:10px;margin-bottom:16px;" loading="lazy"/>
+  <h3 class="feature-title">Self-Help Groups</h3>
+  <p class="feature-desc">30 Women's Self-Help Groups formed with a total corpus of ₹12 lakhs.</p>
+  <p style="font-size:1.1rem;font-weight:700;color:var(--primary);margin-top:8px;">30 SHGs Formed</p>
+</div>
+</div>
+</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-top"><div class="container"><div class="footer-grid">
+    <div class="footer-brand"><div class="org-name">Your Organisation Name</div><p>Empowering communities across Karnataka.</p>
+      <div class="footer-social"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a></div>
+    </div>
+    <div><h4 class="footer-heading">Quick Links</h4><ul class="footer-links">
+      <li><a href="index.html">Home</a></li><li><a href="showcase.html">Showcase</a></li>
+      <li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li>
+    </ul></div>
+    <div><h4 class="footer-heading">Programs</h4><ul class="footer-links">
+      <li><a href="programs.html#education">Education</a></li><li><a href="programs.html#health">Health</a></li>
+    </ul></div>
+    <div><h4 class="footer-heading">Contact</h4><ul class="footer-contact">
+      <li><span class="icon"><i class="fa fa-phone"></i></span> <span data-config="phone">+91 99999 99999</span></li>
+      <li><span class="icon"><i class="fa fa-envelope"></i></span> <span data-config="email">info@yourorganisation.org</span></li>
+    </ul></div>
+  </div></div></div>
+  <div class="footer-bottom"><div class="container"><p>© 2026 Your Organisation Name. All rights reserved.</p></div></div>
+</footer>
+<button class="back-to-top" id="backToTop"><i class="fa fa-chevron-up"></i></button>
+<script src="script.js"></script>
+</body></html>
